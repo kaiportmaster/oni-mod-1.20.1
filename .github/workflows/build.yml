@@ -25,10 +25,17 @@ jobs:
       - uses: gradle/actions/setup-gradle@v3
         with:
           gradle-version: '8.8'
+          cache-disabled: true
 
       - name: Compilar
         working-directory: ${{ env.DIR }}
-        run: gradle build --no-daemon
+        run: |
+          for intento in 1 2 3 4; do
+            gradle build --no-daemon --refresh-dependencies && exit 0
+            echo "Intento $intento fallido; espero 60 segundos"
+            sleep 60
+          done
+          exit 1
 
       - uses: actions/upload-artifact@v4
         with:
