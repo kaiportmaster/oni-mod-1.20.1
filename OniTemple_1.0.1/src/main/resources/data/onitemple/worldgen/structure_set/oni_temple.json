@@ -1,0 +1,14 @@
+{
+ "structures": [
+  {
+   "structure": "onitemple:oni_temple",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 30,
+  "separation": 10,
+  "salt": 91823411
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "CHC",
+  "NSN",
+  "CHC"
+ ],
+ "key": {
+  "C": {
+   "item": "onitemple:crimson_steel"
+  },
+  "H": {
+   "item": "onitemple:demon_heart"
+  },
+  "N": {
+   "item": "minecraft:netherite_ingot"
+  },
+  "S": {
+   "item": "onitemple:oni_soul"
+  }
+ },
+ "result": {
+  "item": "onitemple:seal_true_oni"
+ }
+}

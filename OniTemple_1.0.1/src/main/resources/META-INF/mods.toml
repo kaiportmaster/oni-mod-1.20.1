@@ -1,0 +1,14 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+[[mods]]
+modId="onitemple"
+version="1.0.1"
+displayName="Oni Temple"
+description="La Mascara Oni y el templo que la guarda."
+[[dependencies.onitemple]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
